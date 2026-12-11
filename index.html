@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Frontend preview of the Aresa Secondary School portal using sample information.">
+  <title>Portal Preview | Aresa Secondary School</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="preview-page">
+  <header class="preview-topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">AS</span>
+      <span><strong>Aresa Secondary School</strong><small>School Portal Preview</small></span>
+    </a>
+    <span class="preview-badge">Preview · Sample data</span>
+  </header>
+
+  <main class="preview-main">
+    <section id="previewHome" class="preview-home">
+      <p class="eyebrow">Aresa Secondary School · Kenya</p>
+      <h1>A simple place for school information</h1>
+      <p class="preview-intro">Choose a portal to see how the school system is organised. This preview uses sample information and does not connect to a database.</p>
+
+      <div class="preview-cards" aria-label="Portal previews">
+        <button class="preview-card" type="button" data-preview-role="student">
+          <span class="portal-icon" aria-hidden="true">S</span>
+          <span class="portal-choice-text"><strong>Student Portal</strong><small>Class, results, attendance and notices</small></span>
+          <span class="portal-arrow" aria-hidden="true">›</span>
+        </button>
+        <button class="preview-card" type="button" data-preview-role="teacher">
+          <span class="portal-icon" aria-hidden="true">T</span>
+          <span class="portal-choice-text"><strong>Teacher Portal</strong><small>Classes, subjects and everyday tasks</small></span>
+          <span class="portal-arrow" aria-hidden="true">›</span>
+        </button>
+        <button class="preview-card" type="button" data-preview-role="administrator">
+          <span class="portal-icon" aria-hidden="true">A</span>
+          <span class="portal-choice-text"><strong>Administrator Portal</strong><small>School overview and administration</small></span>
+          <span class="portal-arrow" aria-hidden="true">›</span>
+        </button>
+      </div>
+      <p class="preview-note">This is a visual preview only. Changes are not saved, and all names and figures are fictional.</p>
+    </section>
+
+    <section id="previewDashboard" class="preview-dashboard" hidden>
+      <div class="preview-dashboard-heading">
+        <div>
+          <p class="eyebrow">Sample dashboard</p>
+          <h1 id="previewTitle"></h1>
+          <p id="previewWelcome" class="preview-intro"></p>
+        </div>
+        <button class="text-button" id="previewBack" type="button">← All portals</button>
+      </div>
+      <div class="preview-notice" role="note">Preview only — sample information, not connected to the school database.</div>
+      <div id="previewContent" class="dashboard-grid"></div>
+    </section>
+  </main>
+  <script src="preview.js"></script>
+</body>
+</html>
